@@ -1,0 +1,8 @@
+=== Conversation Started ===
+Date: September 25, 2025 (Thursday)
+Time: 12:34:34 PM
+=============================
+
+[12:34:43 PM] You (raw): what is the capital of Pakistan
+[12:34:44 PM] You (corrected): What is the capital of Pakistan?
+[12:34:45 PM] Gemini: That's outside my area of expertise as NeoCall's virtual agent. Can I help you with questions about NeoCall's features or pricing?

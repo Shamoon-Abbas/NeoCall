@@ -1,0 +1,23 @@
+=== Conversation Started ===
+Date: September 27, 2025 (Saturday)
+Time: 06:57:40 PM
+=============================
+
+[06:57:46 PM] You (raw): hi how are you
+[06:57:47 PM] You (corrected): hi how are you
+[06:57:47 PM] Gemini (smalltalk): Hi — I'm NeoCall's virtual agent. How can I help you today?
+[06:58:10 PM] You (raw): who is the CEO of new call
+[06:58:10 PM] You (corrected): NeoCall's CEO is Maher Muhammad Shamoon Abbas.
+[06:58:10 PM] Gemini: NeoCall's CEO is Maher Muhammad Shamoon Abbas.
+[06:58:23 PM] You (raw): CTO of new call
+[06:58:23 PM] You (corrected): NeoCall's CTO is Muhammad Zeshan Malik.
+[06:58:23 PM] Gemini: NeoCall's CTO is Muhammad Zeshan Malik.
+[06:58:35 PM] You (raw): ok fine now hang
+[06:58:35 PM] You (corrected): ok fine now hang
+[06:58:35 PM] Gemini: Sorry, I couldn't process that right now. Please try again.
+[06:58:46 PM] You (raw): please hang up
+[06:58:46 PM] System: Exit command received (raw)
+
+=== Conversation Ended ===
+Duration: 01:06
+===========================

@@ -1,0 +1,8 @@
+=== Conversation Started ===
+Date: September 25, 2025 (Thursday)
+Time: 12:39:41 PM
+=============================
+
+[12:39:50 PM] You (raw): what is new call
+[12:39:51 PM] You (corrected): What is NeoCall?
+[12:39:52 PM] Gemini: NeoCall is an AI-powered call center replacement offering 24/7 automated customer service and features like multi-language support and CRM integration. To best assist you, could you clarify what specific information about NeoCall you'd like?
